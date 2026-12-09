@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TheGuyWithCam — Official Music Hub &amp; Playlist</title>
-  <meta name="description" content="Stream original Hindi, Marathi, and Rap tracks by TheGuyWithCam in one seamless continuous player." />
+  <title>TheGuyWithCam (@cam_guy13) — Official Music Hub &amp; Playlist</title>
+  <meta name="description" content="Stream original Hindi, Marathi, and Rap tracks by TheGuyWithCam (@cam_guy13) in one seamless continuous player." />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -76,7 +76,7 @@
           <div class="flex items-center gap-2">
             <span class="font-extrabold tracking-tight text-lg text-white">TheGuyWithCam</span>
             <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30">
-              AUDIO ARCHIVE
+              @cam_guy13
             </span>
           </div>
           <p class="text-xs text-slate-400">Original Songs &bull; Continuous YouTube Stream</p>
@@ -91,7 +91,7 @@
           <span>Customize Tracks</span>
         </button>
 
-        <a href="https://www.youtube.com/@TheGuyWithCam?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
+        <a href="https://www.youtube.com/@cam_guy13?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-rose-600 hover:bg-rose-500 text-white shadow-md shadow-rose-600/25 transition">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
             <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
@@ -143,7 +143,7 @@
                 </p>
               </div>
 
-              <a id="watchOnYtLink" href="https://www.youtube.com/@TheGuyWithCam" target="_blank" rel="noopener noreferrer"
+              <a id="watchOnYtLink" href="https://www.youtube.com/@cam_guy13" target="_blank" rel="noopener noreferrer"
                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition">
                 <span>Open on YouTube</span>
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -277,9 +277,9 @@
   <!-- Footer -->
   <footer class="relative z-10 border-t border-white/10 py-6 mt-10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-      <p>&copy; <span id="yearSpan"></span> <strong class="text-slate-200">TheGuyWithCam</strong>. Streamed directly via official YouTube embeds.</p>
+      <p>&copy; <span id="yearSpan"></span> <strong class="text-slate-200">TheGuyWithCam (@cam_guy13)</strong>. Streamed directly via official YouTube embeds.</p>
       <div class="flex items-center gap-4">
-        <a href="https://www.youtube.com/@TheGuyWithCam" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition">YouTube Channel</a>
+        <a href="https://www.youtube.com/@cam_guy13" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition">YouTube Channel</a>
         <button onclick="openStudio()" class="hover:text-amber-300 transition">Manage Playlist</button>
       </div>
     </div>
@@ -475,7 +475,6 @@
           },
           onStateChange: onPlayerStateChange,
           onError: () => {
-            // Auto-skip if a track has embedding disabled
             if (document.getElementById('autoAdvanceToggle').checked && tracks.length > 1) {
               setTimeout(() => playNextTrack(), 1200);
             }
@@ -518,7 +517,6 @@
     function updateActiveTrackUI(isPlaying) {
       const track = tracks[currentTrackIndex];
       if (!track) return;
-      document.getElementById('activeTitle')?.remove();
       document.getElementById('activeTrackTitle').textContent = track.title;
       document.getElementById('activeTrackSubtitle').textContent = track.subtitle || 'TheGuyWithCam • Original Audio';
       document.getElementById('activeCategoryBadge').textContent = track.category || 'Original';
